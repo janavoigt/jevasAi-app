@@ -1,0 +1,6 @@
+module Pods_reactNativeIA {
+  umbrella header "Pods-reactNativeIA-umbrella.h"
+
+  export *
+  module * { export * }
+}
