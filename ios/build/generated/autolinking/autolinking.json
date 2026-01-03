@@ -1,26 +1,50 @@
 {
-  "root": "/Users/jana/Desktop/Portifolio/reactNativeIA",
-  "reactNativePath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native",
+  "root": "/Users/jana/Sources/reactnativeIA",
+  "reactNativePath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native",
   "reactNativeVersion": "0.83",
   "dependencies": {
+    "@react-native-community/voice": {
+      "root": "/Users/jana/Sources/reactnativeIA/node_modules/@react-native-community/voice",
+      "name": "@react-native-community/voice",
+      "platforms": {
+        "ios": {
+          "podspecPath": "/Users/jana/Sources/reactnativeIA/node_modules/@react-native-community/voice/react-native-voice.podspec",
+          "version": "1.1.9",
+          "configurations": [],
+          "scriptPhases": []
+        },
+        "android": {
+          "sourceDir": "/Users/jana/Sources/reactnativeIA/node_modules/@react-native-community/voice/android",
+          "packageImportPath": "import com.wenkesj.voice.VoicePackage;",
+          "packageInstance": "new VoicePackage()",
+          "buildTypes": [],
+          "componentDescriptors": [],
+          "cmakeListsPath": "/Users/jana/Sources/reactnativeIA/node_modules/@react-native-community/voice/android/build/generated/source/codegen/jni/CMakeLists.txt",
+          "cxxModuleCMakeListsModuleName": null,
+          "cxxModuleCMakeListsPath": null,
+          "cxxModuleHeaderName": null,
+          "isPureCxxDependency": false
+        }
+      }
+    },
     "react-native-reanimated": {
-      "root": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-reanimated",
+      "root": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-reanimated",
       "name": "react-native-reanimated",
       "platforms": {
         "ios": {
-          "podspecPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-reanimated/RNReanimated.podspec",
+          "podspecPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-reanimated/RNReanimated.podspec",
           "version": "4.2.1",
           "configurations": [],
           "scriptPhases": []
         },
         "android": {
-          "sourceDir": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-reanimated/android",
+          "sourceDir": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-reanimated/android",
           "packageImportPath": "import com.swmansion.reanimated.ReanimatedPackage;",
           "packageInstance": "new ReanimatedPackage()",
           "buildTypes": [],
           "libraryName": "rnreanimated",
           "componentDescriptors": [],
-          "cmakeListsPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-reanimated/android/build/generated/source/codegen/jni/CMakeLists.txt",
+          "cmakeListsPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-reanimated/android/build/generated/source/codegen/jni/CMakeLists.txt",
           "cxxModuleCMakeListsModuleName": null,
           "cxxModuleCMakeListsPath": null,
           "cxxModuleHeaderName": null,
@@ -29,17 +53,17 @@
       }
     },
     "react-native-safe-area-context": {
-      "root": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-safe-area-context",
+      "root": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-safe-area-context",
       "name": "react-native-safe-area-context",
       "platforms": {
         "ios": {
-          "podspecPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-safe-area-context/react-native-safe-area-context.podspec",
+          "podspecPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-safe-area-context/react-native-safe-area-context.podspec",
           "version": "5.6.2",
           "configurations": [],
           "scriptPhases": []
         },
         "android": {
-          "sourceDir": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-safe-area-context/android",
+          "sourceDir": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-safe-area-context/android",
           "packageImportPath": "import com.th3rdwave.safeareacontext.SafeAreaContextPackage;",
           "packageInstance": "new SafeAreaContextPackage()",
           "buildTypes": [],
@@ -48,7 +72,7 @@
             "RNCSafeAreaProviderComponentDescriptor",
             "RNCSafeAreaViewComponentDescriptor"
           ],
-          "cmakeListsPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt",
+          "cmakeListsPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt",
           "cxxModuleCMakeListsModuleName": null,
           "cxxModuleCMakeListsPath": null,
           "cxxModuleHeaderName": null,
@@ -57,17 +81,17 @@
       }
     },
     "react-native-screens": {
-      "root": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-screens",
+      "root": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-screens",
       "name": "react-native-screens",
       "platforms": {
         "ios": {
-          "podspecPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-screens/RNScreens.podspec",
+          "podspecPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-screens/RNScreens.podspec",
           "version": "4.19.0",
           "configurations": [],
           "scriptPhases": []
         },
         "android": {
-          "sourceDir": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-screens/android",
+          "sourceDir": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-screens/android",
           "packageImportPath": "import com.swmansion.rnscreens.RNScreensPackage;",
           "packageInstance": "new RNScreensPackage()",
           "buildTypes": [],
@@ -87,7 +111,31 @@
             "RNSBottomTabsComponentDescriptor",
             "RNSSafeAreaViewComponentDescriptor"
           ],
-          "cmakeListsPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-screens/android/src/main/jni/CMakeLists.txt",
+          "cmakeListsPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-screens/android/src/main/jni/CMakeLists.txt",
+          "cxxModuleCMakeListsModuleName": null,
+          "cxxModuleCMakeListsPath": null,
+          "cxxModuleHeaderName": null,
+          "isPureCxxDependency": false
+        }
+      }
+    },
+    "react-native-tts": {
+      "root": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-tts",
+      "name": "react-native-tts",
+      "platforms": {
+        "ios": {
+          "podspecPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-tts/TextToSpeech.podspec",
+          "version": "4.1.1",
+          "configurations": [],
+          "scriptPhases": []
+        },
+        "android": {
+          "sourceDir": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-tts/android",
+          "packageImportPath": "import net.no_mad.tts.TextToSpeechPackage;",
+          "packageInstance": "new TextToSpeechPackage()",
+          "buildTypes": [],
+          "componentDescriptors": [],
+          "cmakeListsPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-tts/android/build/generated/source/codegen/jni/CMakeLists.txt",
           "cxxModuleCMakeListsModuleName": null,
           "cxxModuleCMakeListsPath": null,
           "cxxModuleHeaderName": null,
@@ -96,23 +144,23 @@
       }
     },
     "react-native-worklets": {
-      "root": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-worklets",
+      "root": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-worklets",
       "name": "react-native-worklets",
       "platforms": {
         "ios": {
-          "podspecPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-worklets/RNWorklets.podspec",
+          "podspecPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-worklets/RNWorklets.podspec",
           "version": "0.7.1",
           "configurations": [],
           "scriptPhases": []
         },
         "android": {
-          "sourceDir": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-worklets/android",
+          "sourceDir": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-worklets/android",
           "packageImportPath": "import com.swmansion.worklets.WorkletsPackage;",
           "packageInstance": "new WorkletsPackage()",
           "buildTypes": [],
           "libraryName": "rnworklets",
           "componentDescriptors": [],
-          "cmakeListsPath": "/Users/jana/Desktop/Portifolio/reactNativeIA/node_modules/react-native-worklets/android/build/generated/source/codegen/jni/CMakeLists.txt",
+          "cmakeListsPath": "/Users/jana/Sources/reactnativeIA/node_modules/react-native-worklets/android/build/generated/source/codegen/jni/CMakeLists.txt",
           "cxxModuleCMakeListsModuleName": null,
           "cxxModuleCMakeListsPath": null,
           "cxxModuleHeaderName": null,
@@ -283,7 +331,7 @@
         {
           "name": "--path <path>",
           "description": "Path to the React Native project root.",
-          "default": "/Users/jana/Desktop/Portifolio/reactNativeIA/ios"
+          "default": "/Users/jana/Sources/reactnativeIA/ios"
         },
         {
           "name": "--platform <string>",
@@ -583,7 +631,7 @@
   "assets": [],
   "project": {
     "ios": {
-      "sourceDir": "/Users/jana/Desktop/Portifolio/reactNativeIA/ios",
+      "sourceDir": "/Users/jana/Sources/reactnativeIA/ios",
       "xcodeProject": {
         "name": "reactNativeIA.xcworkspace",
         "path": ".",
@@ -592,7 +640,7 @@
       "assets": []
     },
     "android": {
-      "sourceDir": "/Users/jana/Desktop/Portifolio/reactNativeIA/android",
+      "sourceDir": "/Users/jana/Sources/reactnativeIA/android",
       "appName": "app",
       "packageName": "com.reactnativeia",
       "applicationId": "com.reactnativeia",

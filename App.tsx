@@ -1,9 +1,11 @@
-import React from 'react';
-import AppNavigation from './src/navigation'
-
+import React, { useEffect } from "react";
+import AppNavigation from "./src/navigation";
+import { apiCall } from "./src/api/openAi";
 
 export default function App() {
-  return (
-   <AppNavigation />
-  );
+  useEffect(() => {
+    apiCall("what is quantum computing.", []);
+  }, []);
+
+  return <AppNavigation />;
 }
