@@ -7,15 +7,16 @@ import React, { useEffect, useState } from "react";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Image } from "react-native";
 import Features from "../components/Features";
-import { dummyMessages } from "../contants";
 import Voice from "@react-native-community/voice";
 import { apiCall } from "../api/openAi";
 import Tts from "react-native-tts";
+import { dummyMessages } from "../contants";
 
 export default function HomeScreen() {
-  const [messages, setMessages] = useState(dummyMessages);
+  const [messages, setMessages] =
+    useState<{ role: string; content: string }[]>(dummyMessages);
   const [recording, setRecording] = useState(false);
-  const [speaking, setSpeaking] = useState(true);
+  const [speaking, setSpeaking] = useState(false);
   const [result, setResult] = useState("");
 
   const scrollViewRef = React.useRef<ScrollView>(null);
@@ -41,7 +42,8 @@ export default function HomeScreen() {
 
   const startRecording = async () => {
     setRecording(true);
-    Tts.stop();
+    setSpeaking(true);
+    // Tts.stop();
     try {
       await Voice.start("en-US");
     } catch (error) {
@@ -60,12 +62,13 @@ export default function HomeScreen() {
   };
 
   const stopSpeaking = () => {
-    Tts.stop();
+    // Tts.stop();
     setSpeaking(false);
+    setRecording(false);
   };
 
   const clearMessages = () => {
-    Tts.stop();
+    // Tts.stop();
     setMessages([]);
   };
 
@@ -119,9 +122,10 @@ export default function HomeScreen() {
   //     Tts.addEventListener("tts-progress", (event) =>
   //       console.log("progress", event)
   //     );
-  //     Tts.addEventListener("tts-finish", (event) =>
-  //       console.log("finish", event)
-  //     );
+  //     Tts.addEventListener("tts-finish", (event) => {
+  //       console.log("finish", event);
+  //       setSpeaking(false);
+  //     });
   //     Tts.addEventListener("tts-cancel", (event) =>
   //       console.log("cancel", event)
   //     );
@@ -257,7 +261,10 @@ export default function HomeScreen() {
         {/*recording, clear and stop buttons*/}
         <View
           style={{
-            flexDirection: "row",
+            position: "absolute",
+            bottom: 24,
+            left: 0,
+            right: 0,
             justifyContent: "center",
             alignItems: "center",
           }}

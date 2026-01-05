@@ -22,7 +22,7 @@ export default function Features() {
           backgroundColor: "#a7f3d0",
           padding: 16,
           borderRadius: 12,
-          rowGap: 8,
+          rowGap: 0,
         }}
       >
         <View
